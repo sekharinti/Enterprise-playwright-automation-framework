@@ -4,7 +4,6 @@ import HomePage from "./HomePage";
 
 export default class LoginPage {
   private readonly usernameInputSelector = "#username";
-  private readonly usernameInputSelectors = ["#username",'input[name="username"]', ".username", "//*[@id='username]"];
   private readonly passwordInputSelector = "#password";
   private readonly loginButtonSelector = "#Login";
 
